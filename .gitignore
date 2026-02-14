@@ -1,0 +1,4 @@
+*
+!lobbies/
+!/*.py
+!.gitignore
